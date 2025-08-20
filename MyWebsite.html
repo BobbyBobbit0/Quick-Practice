@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyWebsite</title>
+  <style>
+    header {
+      background-color: rgb(7, 140, 202);
+      padding: 10px;
+    }
+
+    body {
+        background-color: rgb(103, 97, 143);
+    }
+
+    .intro {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(78, 186, 210);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: row-reverse;  
+      gap: 20px;
+      margin: 20px;
+    }
+
+    aside {
+      width: 200px;
+      background-color: #c1c2c9;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    section {
+      flex: 1;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    nav a {
+            display: inline-block;
+            padding: 8px 12px;
+            text-decoration: none;
+            background-color: rgb(7, 202, 189);
+            border-radius: 6px;
+            color: #000;
+            font-size: 16px; /* fixed from blank */
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: cadetblue;
+            color: #fff;
+        }
+    footer {
+        background-color: #c1c2c9;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+        border-radius: 8px;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Louise's website</h1>
+  </header>
+
+  <div class="intro">
+    <h3>Hello my name is Louise, welcome to my website</h3>
+    <nav>
+        <a href="../Desktop/MyWebsite/PhotoGallery.html">Pictures ng pogi</a>
+        <a href="https://www.facebook.com/louise.buen01937373816">FB ng pogi</a>
+        <a href="https://www.instagram.com/wisbwen/">IG ng pogi</a>
+
+
+    </nav>
+  </div>
+
+  <main class="content">
+    <section>
+      <p>
+        My name is Louise Buen, I am 21 years old, I was born in July 22, 2004 in Los Baños, Laguna.
+        I am currently studying at La Verdad Christian College taking Bachelor of Science in Information Systems.
+        I love to go cycling when I was in Bicol. I was once known as a cyclist in my town, I was once called <i>mamaw,</i>
+        because I was one of the strongest cyclists in our town.
+      </p>
+    </section>
+
+    <aside>
+      <h3>Did you know?</h3>
+      <p>“Mamaw” is Filipino slang for someone who is extremely strong or skilled.</p>
+    </aside>
+  </main>
+
+  <footer>
+      <p>© 2024 Louise Buen. All rights reserved.</p>
+  </footer>
+</body>
+</html>
